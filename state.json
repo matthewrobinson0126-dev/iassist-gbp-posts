@@ -50,7 +50,8 @@
       "https://iassist.net.za/pages/xbox-one-hdmi-port-repair"
     ],
     "switch": [
-      "https://iassist.net.za/pages/nintendo-switch-repairs"
+      "https://iassist.net.za/pages/nintendo-switch-repairs",
+      "https://iassist.net.za/pages/switch-2-repair"
     ]
   },
   "history": [
@@ -691,18 +692,28 @@
       "headline": "iPhone Repairs for Northcliff",
       "button": "LEARN_MORE",
       "image": "2026-11-27-iphone-repair-northcliff.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "group": "switch",
+      "page": "https://iassist.net.za/pages/switch-2-repair",
+      "name": "switch-2-repair",
+      "writer": "bank",
+      "headline": "Nintendo Switch 2 Repair",
+      "button": "CALL",
+      "image": "2026-11-28-nintendo-switch-2-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -105,
-    "playstation": -123,
-    "ipad": 34,
-    "controllers": -123,
-    "macbook": 111,
-    "xbox": -123,
-    "watch": 17,
-    "switch": 171,
-    "desktop": 141
+    "iphone": -42,
+    "playstation": -108,
+    "ipad": 92,
+    "controllers": -108,
+    "macbook": 162,
+    "xbox": -108,
+    "watch": 46,
+    "switch": -108,
+    "desktop": 174
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
