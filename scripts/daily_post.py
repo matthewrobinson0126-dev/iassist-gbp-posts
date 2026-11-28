@@ -579,11 +579,13 @@ def utm(url, slug):
 
 
 # ---------- storm mode (Matthew, 2026-11-29) ----------
-# The morning after a real thunderstorm, hail or a very wet day at the shop (Open-Meteo, free, no key), the 08:00
-# device post becomes a storm-damage post instead. At most once every 3 days. No prices, no phone numbers, no stories.
+# The morning after a SEVERE storm at the shop (hail, or a thunderstorm with 20 mm+ rain or 60 km/h+ gusts; Open-Meteo,
+# free, no key), the 08:00 device post becomes a storm-damage post instead. At most once a week. No prices, no phone numbers, no stories.
 STORM_LAT, STORM_LNG = -26.1368, 28.1065
 STORM_CODES = {95: "thunderstorm", 96: "thunderstorm with hail", 99: "severe thunderstorm with hail"}
 STORM_RAIN_MM = 20
+STORM_GUST_KMH = 60
+STORM_GAP_DAYS = 7  # at most one storm post a week
 STORM_POSTS = [
     {"key": "playstation", "label": "Storm Damage", "page": f"{SITE}/blogs/repairs/ps5-no-signal-after-storm-hdmi-port",
      "headline": "Console dead after the storm?", "subline": "Free diagnostic in Silvamonte, Johannesburg",
@@ -613,18 +615,21 @@ STORM_POSTS = [
 
 
 def storm_yesterday():
-    """'thunderstorm' / 'thunderstorm with hail' / 'heavy rain' when yesterday was stormy at the shop, else ''."""
+    """A label when yesterday was a SEVERE storm at the shop, else ''. Matthew (2026-11-29): only on days with crazy
+    lightning and storms, not every afternoon thunderstorm: hail, or a thunderstorm with 20 mm+ rain or 60 km/h+ gusts."""
     q = (f"https://api.open-meteo.com/v1/forecast?latitude={STORM_LAT}&longitude={STORM_LNG}&past_days=1&forecast_days=1"
-         "&timezone=Africa%2FJohannesburg&daily=weather_code,precipitation_sum")
+         "&timezone=Africa%2FJohannesburg&daily=weather_code,precipitation_sum,wind_gusts_10m_max")
     try:
         d = json.loads(fetch(q, timeout=20))["daily"]
     except Exception as exc:
         print(f"::warning::Storm check skipped ({type(exc).__name__}: {exc})")
         return ""
-    code, rain = int(d["weather_code"][0] or 0), float(d["precipitation_sum"][0] or 0)
-    if code in STORM_CODES:
+    code, rain, gust = int(d["weather_code"][0] or 0), float(d["precipitation_sum"][0] or 0), float(d["wind_gusts_10m_max"][0] or 0)
+    if code in (96, 99):
         return STORM_CODES[code]
-    return "heavy rain" if rain >= STORM_RAIN_MM else ""
+    if code == 95 and (rain >= STORM_RAIN_MM or gust >= STORM_GUST_KMH):
+        return "severe thunderstorm"
+    return ""
 
 
 def storm_post(state, now):
@@ -632,7 +637,7 @@ def storm_post(state, now):
     if SLOT != "device" or os.environ.get("PAGE") or os.environ.get("NO_STORM"):
         return None
     last = state.get("storm_last")
-    if last and (now.date() - datetime.strptime(last, "%Y-%m-%d").date()).days < 3:
+    if last and (now.date() - datetime.strptime(last, "%Y-%m-%d").date()).days < STORM_GAP_DAYS:
         return None
     storm = os.environ.get("FORCE_STORM", "").strip() or storm_yesterday()
     if not storm:
