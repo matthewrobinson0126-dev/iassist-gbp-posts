@@ -702,6 +702,16 @@
       "headline": "Nintendo Switch 2 Repair",
       "button": "CALL",
       "image": "2026-11-28-nintendo-switch-2-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-courier-nationwide",
+      "name": "apple-repair-courier-nationwide--desktop",
+      "writer": "bank",
+      "headline": "iMac & Mac mini Repairs Nationwide",
+      "button": "LEARN_MORE",
+      "image": "2026-11-28-imac-and-mac-mini-repair-courier-nationwide.jpg"
     }
   ],
   "credits": {
@@ -746,6 +756,7 @@
     "apple-watch-charging-repair-near-covid-testing-drive-through-dunkeld--watch",
     "iphone-repair-mooikloof--iphone",
     "apple-repair-constantia-kloof--watch",
-    "iphone-repair-northcliff--iphone"
+    "iphone-repair-northcliff--iphone",
+    "apple-repair-courier-nationwide--desktop"
   ]
 }
