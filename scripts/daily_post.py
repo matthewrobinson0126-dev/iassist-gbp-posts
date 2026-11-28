@@ -577,9 +577,85 @@ def utm(url, slug):
     return f"{url}{sep}utm_source=google&utm_medium=organic&utm_campaign=gbp_post&utm_content={slug}"
 
 
+
+# ---------- storm mode (Matthew, 2026-11-29) ----------
+# The morning after a real thunderstorm, hail or a very wet day at the shop (Open-Meteo, free, no key), the 08:00
+# device post becomes a storm-damage post instead. At most once every 3 days. No prices, no phone numbers, no stories.
+STORM_LAT, STORM_LNG = -26.1368, 28.1065
+STORM_CODES = {95: "thunderstorm", 96: "thunderstorm with hail", 99: "severe thunderstorm with hail"}
+STORM_RAIN_MM = 20
+STORM_POSTS = [
+    {"key": "playstation", "label": "Storm Damage", "page": f"{SITE}/blogs/repairs/ps5-no-signal-after-storm-hdmi-port",
+     "headline": "Console dead after the storm?", "subline": "Free diagnostic in Silvamonte, Johannesburg",
+     "summary": "Yesterday's {storm} reached our part of Johannesburg. If your PlayStation or Xbox won't turn on, shows no "
+                "picture, or the wired internet has stopped working, a surge may have reached the power supply, the HDMI "
+                "chip or the network port.\n\nDon't keep switching it on to test it. Unplug it and bring it in for a free "
+                "diagnostic. We repair power supplies and do board-level work in our Silvamonte workshop, and we quote "
+                "before any work starts.\n\nNext time a storm builds, unplug the power, HDMI and network cables, or put the "
+                "TV and console on one proper surge protector together.\n\nTap Learn more to see what lightning damages "
+                "inside a console."},
+    {"key": "desktop", "label": "Storm Damage", "page": f"{SITE}/pages/imac-power-supply-repair",
+     "headline": "iMac or Mac mini dead after the storm?", "subline": "Free diagnostic in Silvamonte, Johannesburg",
+     "summary": "Yesterday's {storm} reached our part of Johannesburg. A surge through the power or the network cable can "
+                "leave an iMac or Mac mini completely dead, often in the power supply or on the logic board.\n\nDon't keep "
+                "pressing the power button. Unplug it and bring it in for a free diagnostic. We do board-level repairs in "
+                "our Silvamonte workshop and quote before any work starts.\n\nNext time a storm builds, unplug the power "
+                "and network cables, or use a surge protector with voltage cut-off.\n\nTap Learn more for iMac power "
+                "supply repairs."},
+    {"key": "iphone", "label": "Storm Damage", "page": f"{SITE}/blogs/repairs/lightning-damaged-phone-charger-iphone",
+     "headline": "Storm damage? We check it free", "subline": "iPhone, iPad, MacBook, iMac and consoles",
+     "summary": "Yesterday's {storm} reached our part of Johannesburg. If something stopped working afterwards, a charger "
+                "that won't charge, an iPhone that won't charge even on a new cable, a MacBook, iMac or console that won't "
+                "turn on, bring it in.\n\nTry another charger first: the charger often takes the hit. If that doesn't help, "
+                "we'll run a free diagnostic in our Silvamonte workshop and quote before any work starts.\n\nTap Learn "
+                "more for what to check after a storm."},
+]
+
+
+def storm_yesterday():
+    """'thunderstorm' / 'thunderstorm with hail' / 'heavy rain' when yesterday was stormy at the shop, else ''."""
+    q = (f"https://api.open-meteo.com/v1/forecast?latitude={STORM_LAT}&longitude={STORM_LNG}&past_days=1&forecast_days=1"
+         "&timezone=Africa%2FJohannesburg&daily=weather_code,precipitation_sum")
+    try:
+        d = json.loads(fetch(q, timeout=20))["daily"]
+    except Exception as exc:
+        print(f"::warning::Storm check skipped ({type(exc).__name__}: {exc})")
+        return ""
+    code, rain = int(d["weather_code"][0] or 0), float(d["precipitation_sum"][0] or 0)
+    if code in STORM_CODES:
+        return STORM_CODES[code]
+    return "heavy rain" if rain >= STORM_RAIN_MM else ""
+
+
+def storm_post(state, now):
+    """Today's storm post, or None (not a storm morning, a manual page run, or one went out in the last 3 days)."""
+    if SLOT != "device" or os.environ.get("PAGE") or os.environ.get("NO_STORM"):
+        return None
+    last = state.get("storm_last")
+    if last and (now.date() - datetime.strptime(last, "%Y-%m-%d").date()).days < 3:
+        return None
+    storm = os.environ.get("FORCE_STORM", "").strip() or storm_yesterday()
+    if not storm:
+        return None
+    n = state.get("storm_n", 0)
+    p = dict(STORM_POSTS[n % len(STORM_POSTS)])
+    try:
+        fetch(p["page"])
+    except Exception:
+        p["page"] = f"{SITE}/pages/console-repairs" if p["key"] == "playstation" else f"{SITE}/pages/apple-repair"
+    p["summary"] = p["summary"].format(storm=storm)
+    p["price_from"], p["cta"] = "", "LEARN_MORE"
+    state["storm_last"], state["storm_n"] = now.strftime("%Y-%m-%d"), n + 1
+    print(f"Storm mode: yesterday's {storm} - posting '{p['headline']}'")
+    return p
+
+
 def build():
     state = load_state()
     now = datetime.now(SAST)
+    sp = storm_post(state, now)
+    if sp:
+        return build_storm(state, now, sp)
     key, label, url, device = pick_topic(state, SLOT == "location")
     slug = slug_of(url)
     name = f"{slug}--{device}" if device else slug  # bank file / image name
@@ -643,6 +719,25 @@ def build():
         state["posted"].setdefault(key, []).append(url)
     entry = {"date": today, "group": key, "page": url, "name": name, "writer": writer,
              "headline": post["headline"], "button": post["cta"], "image": img_name}
+    state["history"] = (state["history"] + [entry])[-400:]
+    STATE.write_text(json.dumps(state, indent=2) + "\n")
+    write_log(state["history"], state.get("needs_refresh", []))
+    print(json.dumps(payload, indent=2))
+
+
+def build_storm(state, now, post):
+    today = now.strftime("%Y-%m-%d")
+    POSTS_DIR.mkdir(exist_ok=True)
+    img_name = f"{today}-{slugify(post['headline'] + ' Johannesburg')}.jpg"
+    alt = f"{post['headline']} iAssist Repair, Shop 4, Silvercrest Shopping Centre, Silvamonte, Johannesburg"
+    render(post["key"], post["label"], post, POSTS_DIR / img_name,
+           meta={"title": post["headline"], "alt": alt, "keywords": [post["headline"], "storm damage", "iAssist Repair", "Johannesburg"]})
+    name = "storm--" + slug_of(post["page"])
+    payload = {"topic": post["headline"][:58], "summary": post["summary"], "image_url": f"{PAGES_BASE}/posts/{img_name}",
+               "cta_type": "LEARN_MORE", "cta_url": utm(post["page"], name), "image_alt": alt}
+    POST.write_text(json.dumps(payload, indent=2) + "\n")
+    entry = {"date": today, "group": "storm", "page": post["page"], "name": name, "writer": "storm mode",
+             "headline": post["headline"], "button": "LEARN_MORE", "image": img_name}
     state["history"] = (state["history"] + [entry])[-400:]
     STATE.write_text(json.dumps(state, indent=2) + "\n")
     write_log(state["history"], state.get("needs_refresh", []))
