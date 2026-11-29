@@ -723,6 +723,16 @@
       "headline": "MacBook Air Fan & Thermal Service",
       "button": "LEARN_MORE",
       "image": "2026-11-29-macbook-air-fan-and-thermal-service-johannesburg.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-digital-crown-repair-near-cape-storm-retail-lyme-park",
+      "name": "apple-watch-digital-crown-repair-near-cape-storm-retail-lyme-park--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Crown Repair Near Lyme Park",
+      "button": "LEARN_MORE",
+      "image": "2026-11-29-apple-watch-crown-repair-near-lyme-park.jpg"
     }
   ],
   "credits": {
@@ -768,6 +778,7 @@
     "iphone-repair-mooikloof--iphone",
     "apple-repair-constantia-kloof--watch",
     "iphone-repair-northcliff--iphone",
-    "apple-repair-courier-nationwide--desktop"
+    "apple-repair-courier-nationwide--desktop",
+    "apple-watch-digital-crown-repair-near-cape-storm-retail-lyme-park--watch"
   ]
 }
