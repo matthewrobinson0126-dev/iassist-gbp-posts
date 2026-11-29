@@ -29,7 +29,8 @@
       "https://iassist.net.za/pages/macbook-air-audio-jack-io-board-repair",
       "https://iassist.net.za/pages/macbook-air-battery-replacement",
       "https://iassist.net.za/pages/macbook-air-charging-port-repair",
-      "https://iassist.net.za/pages/macbook-air-data-recovery"
+      "https://iassist.net.za/pages/macbook-air-data-recovery",
+      "https://iassist.net.za/pages/macbook-air-fan-thermal-service"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -712,18 +713,28 @@
       "headline": "iMac & Mac mini Repairs Nationwide",
       "button": "LEARN_MORE",
       "image": "2026-11-28-imac-and-mac-mini-repair-courier-nationwide.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-fan-thermal-service",
+      "name": "macbook-air-fan-thermal-service",
+      "writer": "bank",
+      "headline": "MacBook Air Fan & Thermal Service",
+      "button": "LEARN_MORE",
+      "image": "2026-11-29-macbook-air-fan-and-thermal-service-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -42,
-    "playstation": -108,
-    "ipad": 92,
-    "controllers": -108,
-    "macbook": 162,
-    "xbox": -108,
-    "watch": 46,
-    "switch": -108,
-    "desktop": 174
+    "iphone": 21,
+    "playstation": -93,
+    "ipad": 150,
+    "controllers": -93,
+    "macbook": -81,
+    "xbox": -93,
+    "watch": 75,
+    "switch": -93,
+    "desktop": 207
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
