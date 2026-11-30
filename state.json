@@ -744,6 +744,16 @@
       "headline": "iMac 27-inch 2013-2014 Repair",
       "button": "BOOK",
       "image": "2026-11-30-imac-27-inch-2013-2014-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-01",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-charging-repair-near-poplar-on-park-river-club",
+      "name": "apple-watch-charging-repair-near-poplar-on-park-river-club--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Charging Repair Near Poplar On Park",
+      "button": "LEARN_MORE",
+      "image": "2026-12-01-apple-watch-charging-repair-near-poplar-on-park.jpg"
     }
   ],
   "credits": {
@@ -790,6 +800,7 @@
     "apple-repair-constantia-kloof--watch",
     "iphone-repair-northcliff--iphone",
     "apple-repair-courier-nationwide--desktop",
-    "apple-watch-digital-crown-repair-near-cape-storm-retail-lyme-park--watch"
+    "apple-watch-digital-crown-repair-near-cape-storm-retail-lyme-park--watch",
+    "apple-watch-charging-repair-near-poplar-on-park-river-club--watch"
   ]
 }
