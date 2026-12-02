@@ -22,7 +22,8 @@
       "https://iassist.net.za/pages/ipad-5th-gen-repair",
       "https://iassist.net.za/pages/ipad-6th-gen-repair",
       "https://iassist.net.za/pages/ipad-7th-gen-repair",
-      "https://iassist.net.za/pages/ipad-8th-gen-repair"
+      "https://iassist.net.za/pages/ipad-8th-gen-repair",
+      "https://iassist.net.za/pages/ipad-9th-gen-repair"
     ],
     "macbook": [
       "https://iassist.net.za/pages/macbook-air-11-inch-repair",
@@ -754,18 +755,28 @@
       "headline": "Apple Watch Charging Repair Near Poplar On Park",
       "button": "LEARN_MORE",
       "image": "2026-12-01-apple-watch-charging-repair-near-poplar-on-park.jpg"
+    },
+    {
+      "date": "2026-12-02",
+      "group": "ipad",
+      "page": "https://iassist.net.za/pages/ipad-9th-gen-repair",
+      "name": "ipad-9th-gen-repair",
+      "writer": "bank",
+      "headline": "iPad 9th Gen Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-02-ipad-9th-gen-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 84,
-    "playstation": -78,
-    "ipad": 208,
-    "controllers": -78,
-    "macbook": -30,
-    "xbox": -78,
-    "watch": 104,
-    "switch": -78,
-    "desktop": -54
+    "iphone": 147,
+    "playstation": -63,
+    "ipad": -28,
+    "controllers": -63,
+    "macbook": 21,
+    "xbox": -63,
+    "watch": 133,
+    "switch": -63,
+    "desktop": -21
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
