@@ -807,6 +807,16 @@
       "headline": "Apple Watch Side Button Repair",
       "button": "CALL",
       "image": "2026-12-04-apple-watch-side-button-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-logic-board-repair-near-rosewood-park-south-view",
+      "name": "apple-watch-logic-board-repair-near-rosewood-park-south-view--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Logic Board Repair Near Rosewood",
+      "button": "LEARN_MORE",
+      "image": "2026-12-04-apple-watch-logic-board-repair-near-rosewood.jpg"
     }
   ],
   "credits": {
@@ -856,6 +866,7 @@
     "apple-watch-digital-crown-repair-near-cape-storm-retail-lyme-park--watch",
     "apple-watch-charging-repair-near-poplar-on-park-river-club--watch",
     "apple-watch-band-repair-near-netcare-olivedale-clinic-north-riding--watch",
-    "iphone-repair-northriding--iphone"
+    "iphone-repair-northriding--iphone",
+    "apple-watch-logic-board-repair-near-rosewood-park-south-view--watch"
   ]
 }
