@@ -43,7 +43,8 @@
     "watch": [
       "https://iassist.net.za/pages/apple-watch-back-glass-repair",
       "https://iassist.net.za/pages/apple-watch-band-repair",
-      "https://iassist.net.za/pages/apple-watch-battery-replacement"
+      "https://iassist.net.za/pages/apple-watch-battery-replacement",
+      "https://iassist.net.za/pages/apple-watch-button-repair"
     ],
     "controllers": [
       "https://iassist.net.za/pages/controller-repairs",
@@ -796,18 +797,28 @@
       "headline": "iPhone Repairs for Northriding",
       "button": "LEARN_MORE",
       "image": "2026-12-03-iphone-repair-northriding.jpg"
+    },
+    {
+      "date": "2026-12-04",
+      "group": "watch",
+      "page": "https://iassist.net.za/pages/apple-watch-button-repair",
+      "name": "apple-watch-button-repair",
+      "writer": "bank",
+      "headline": "Apple Watch Side Button Repair",
+      "button": "CALL",
+      "image": "2026-12-04-apple-watch-side-button-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -84,
-    "playstation": -48,
-    "ipad": 30,
-    "controllers": -48,
-    "macbook": 72,
-    "xbox": -48,
-    "watch": 162,
-    "switch": -48,
-    "desktop": 12
+    "iphone": -21,
+    "playstation": -33,
+    "ipad": 88,
+    "controllers": -33,
+    "macbook": 123,
+    "xbox": -33,
+    "watch": -103,
+    "switch": -33,
+    "desktop": 45
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
