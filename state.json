@@ -32,7 +32,8 @@
       "https://iassist.net.za/pages/macbook-air-battery-replacement",
       "https://iassist.net.za/pages/macbook-air-charging-port-repair",
       "https://iassist.net.za/pages/macbook-air-data-recovery",
-      "https://iassist.net.za/pages/macbook-air-fan-thermal-service"
+      "https://iassist.net.za/pages/macbook-air-fan-thermal-service",
+      "https://iassist.net.za/pages/macbook-air-hinge-housing-repair"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -817,18 +818,28 @@
       "headline": "Apple Watch Logic Board Repair Near Rosewood",
       "button": "LEARN_MORE",
       "image": "2026-12-04-apple-watch-logic-board-repair-near-rosewood.jpg"
+    },
+    {
+      "date": "2026-12-05",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-hinge-housing-repair",
+      "name": "macbook-air-hinge-housing-repair",
+      "writer": "bank",
+      "headline": "MacBook Air Hinge & Housing Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-05-macbook-air-hinge-and-housing-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -21,
-    "playstation": -33,
-    "ipad": 88,
-    "controllers": -33,
-    "macbook": 123,
-    "xbox": -33,
-    "watch": -103,
-    "switch": -33,
-    "desktop": 45
+    "iphone": 42,
+    "playstation": -18,
+    "ipad": 146,
+    "controllers": -18,
+    "macbook": -120,
+    "xbox": -18,
+    "watch": -74,
+    "switch": -18,
+    "desktop": 78
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
