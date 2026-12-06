@@ -849,6 +849,16 @@
       "headline": "iPad Air 11-inch M2 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-06-ipad-air-11-inch-m2-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-06",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-pretoria",
+      "name": "iphone-repair-pretoria--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Pretoria",
+      "button": "LEARN_MORE",
+      "image": "2026-12-06-iphone-repair-pretoria.jpg"
     }
   ],
   "credits": {
@@ -900,6 +910,7 @@
     "apple-watch-band-repair-near-netcare-olivedale-clinic-north-riding--watch",
     "iphone-repair-northriding--iphone",
     "apple-watch-logic-board-repair-near-rosewood-park-south-view--watch",
-    "apple-repair-dainfern-lonehill--iphone"
+    "apple-repair-dainfern-lonehill--iphone",
+    "iphone-repair-pretoria--iphone"
   ]
 }
