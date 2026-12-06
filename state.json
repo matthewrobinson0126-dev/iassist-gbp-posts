@@ -24,7 +24,8 @@
       "https://iassist.net.za/pages/ipad-6th-gen-repair",
       "https://iassist.net.za/pages/ipad-7th-gen-repair",
       "https://iassist.net.za/pages/ipad-8th-gen-repair",
-      "https://iassist.net.za/pages/ipad-9th-gen-repair"
+      "https://iassist.net.za/pages/ipad-9th-gen-repair",
+      "https://iassist.net.za/pages/ipad-air-11-m2-repair"
     ],
     "macbook": [
       "https://iassist.net.za/pages/macbook-air-11-inch-repair",
@@ -838,18 +839,28 @@
       "headline": "iPhone Repairs for Dainfern & Lonehill",
       "button": "LEARN_MORE",
       "image": "2026-12-05-iphone-repair-dainfern-lonehill.jpg"
+    },
+    {
+      "date": "2026-12-06",
+      "group": "ipad",
+      "page": "https://iassist.net.za/pages/ipad-air-11-m2-repair",
+      "name": "ipad-air-11-m2-repair",
+      "writer": "bank",
+      "headline": "iPad Air 11-inch M2 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-06-ipad-air-11-inch-m2-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 42,
-    "playstation": -18,
-    "ipad": 146,
-    "controllers": -18,
-    "macbook": -120,
-    "xbox": -18,
-    "watch": -74,
-    "switch": -18,
-    "desktop": 78
+    "iphone": 105,
+    "playstation": -3,
+    "ipad": -90,
+    "controllers": -3,
+    "macbook": -69,
+    "xbox": -3,
+    "watch": -45,
+    "switch": -3,
+    "desktop": 111
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
