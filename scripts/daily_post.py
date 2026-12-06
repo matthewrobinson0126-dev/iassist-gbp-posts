@@ -16,7 +16,7 @@ import sys
 import time
 import html as htmlmod
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 try:
@@ -572,6 +572,45 @@ def set_ending(summary, cta, original_cta):
     return "\n\n".join(paras + [CTA_ENDINGS[cta]])
 
 
+# ---------- holiday closure (Matthew, 2026-12-06) ----------
+# Shop closes 12:00 Thu 24 Dec 2026, reopens Thu 7 Jan 2027. Cut-off for small repairs: Sat 19 Dec (courier or walk-in).
+# Each post in a window gets its line just above the "Tap ..." ending. From 8 Jan nothing changes: it switches itself off.
+HOLIDAY_LINES = [
+    (date(2026, 12, 7), date(2026, 12, 19),
+     "Holiday hours: we close at 12:00 on Thu 24 Dec and reopen on Thu 7 Jan. Get small repairs to us by Sat 19 Dec "
+     "(courier or walk-in) and they're back before we close. Motherboard repairs booked now are done in January."),
+    (date(2026, 12, 20), date(2026, 12, 24),
+     "Holiday hours: we close at 12:00 on Thu 24 Dec and reopen on Thu 7 Jan. Repairs booked now are done from 7 Jan, "
+     "so message us on WhatsApp to get your spot in the queue."),
+    (date(2026, 12, 25), date(2027, 1, 6),
+     "We're closed for the holidays and reopen on Thu 7 Jan. You can still WhatsApp us or send a quote request any "
+     "time. We'll reply and book you in for when we're back."),
+]
+GBP_MAX = 1490  # Google allows 1,500 characters
+
+
+def holiday_line(now):
+    d = now.date()
+    return next((line for start, end, line in HOLIDAY_LINES if start <= d <= end), "")
+
+
+def closed_today(now):
+    return HOLIDAY_LINES[-1][0] <= now.date() <= HOLIDAY_LINES[-1][1]
+
+
+def add_holiday(summary, now):
+    """Put the holiday line above the 'Tap ...' ending; drop body paragraphs from the end if it gets too long."""
+    line = holiday_line(now)
+    if not line or line in summary:
+        return summary
+    paras = summary.rstrip().split("\n\n")
+    ending = [paras.pop()] if len(paras) > 1 and paras[-1].startswith("Tap ") else []
+    while len("\n\n".join(paras + [line] + ending)) > GBP_MAX and len(paras) > 1:
+        paras.pop()
+    text = "\n\n".join(paras + [line] + ending)
+    return text if len(text) <= GBP_MAX else summary
+
+
 def utm(url, slug):
     sep = "&" if "?" in url else "?"
     return f"{url}{sep}utm_source=google&utm_medium=organic&utm_campaign=gbp_post&utm_content={slug}"
@@ -648,7 +687,7 @@ def storm_post(state, now):
         fetch(p["page"])
     except Exception:
         p["page"] = f"{SITE}/pages/console-repairs" if p["key"] == "playstation" else f"{SITE}/pages/apple-repair"
-    p["summary"] = p["summary"].format(storm=storm)
+    p["summary"] = add_holiday(p["summary"].format(storm=storm), now)
     p["price_from"], p["cta"] = "", "LEARN_MORE"
     state["storm_last"], state["storm_n"] = now.strftime("%Y-%m-%d"), n + 1
     print(f"Storm mode: yesterday's {storm} - posting '{p['headline']}'")
@@ -690,7 +729,9 @@ def build():
     cta = choose_cta(now) if not device else (os.environ.get("BUTTON", "").strip().upper() or "LEARN_MORE")
     if cta not in CTA_ENDINGS:
         cta = "LEARN_MORE"  # location posts send people to the suburb page
-    post["summary"] = set_ending(post["summary"], cta, post["cta"])
+    if cta == "CALL" and closed_today(now):
+        cta = "LEARN_MORE"  # nobody to answer the phone while the shop is closed
+    post["summary"] = add_holiday(set_ending(post["summary"], cta, post["cta"]), now)
     post["cta"] = cta
     used = {h.get("name", slug_of(h["page"])) for h in state["history"]} | {name}
     print(f"Post written by: {writer}. Pre-written posts not used yet: {len(bank_slugs() - used)}")
