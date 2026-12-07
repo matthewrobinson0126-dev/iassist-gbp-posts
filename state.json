@@ -10,7 +10,8 @@
       "https://iassist.net.za/pages/iphone-12-pro-repair",
       "https://iassist.net.za/pages/iphone-12-repair",
       "https://iassist.net.za/pages/iphone-13-mini-repair",
-      "https://iassist.net.za/pages/iphone-13-pro-max-repair"
+      "https://iassist.net.za/pages/iphone-13-pro-max-repair",
+      "https://iassist.net.za/pages/iphone-13-pro-repair"
     ],
     "playstation": [
       "https://iassist.net.za/pages/playstation-repairs",
@@ -859,18 +860,28 @@
       "headline": "iPhone Repairs for Pretoria",
       "button": "LEARN_MORE",
       "image": "2026-12-06-iphone-repair-pretoria.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "group": "iphone",
+      "page": "https://iassist.net.za/pages/iphone-13-pro-repair",
+      "name": "iphone-13-pro-repair",
+      "writer": "bank",
+      "headline": "iPhone 13 Pro Repair",
+      "button": "BOOK",
+      "image": "2026-12-07-iphone-13-pro-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 105,
-    "playstation": -3,
-    "ipad": -90,
-    "controllers": -3,
-    "macbook": -69,
-    "xbox": -3,
-    "watch": -45,
-    "switch": -3,
-    "desktop": 111
+    "iphone": -126,
+    "playstation": 12,
+    "ipad": -32,
+    "controllers": 12,
+    "macbook": -18,
+    "xbox": 12,
+    "watch": -16,
+    "switch": 12,
+    "desktop": 144
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
