@@ -870,6 +870,16 @@
       "headline": "iPhone 13 Pro Repair",
       "button": "BOOK",
       "image": "2026-12-07-iphone-13-pro-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-douglasdale",
+      "name": "apple-repair-douglasdale--ipad",
+      "writer": "bank",
+      "headline": "iPad Repairs for Douglasdale",
+      "button": "LEARN_MORE",
+      "image": "2026-12-08-ipad-repair-douglasdale.jpg"
     }
   ],
   "credits": {
@@ -922,6 +932,7 @@
     "iphone-repair-northriding--iphone",
     "apple-watch-logic-board-repair-near-rosewood-park-south-view--watch",
     "apple-repair-dainfern-lonehill--iphone",
-    "iphone-repair-pretoria--iphone"
+    "iphone-repair-pretoria--iphone",
+    "apple-repair-douglasdale--ipad"
   ]
 }
