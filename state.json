@@ -891,6 +891,16 @@
       "headline": "iMac 27-inch 5K 2015-2017 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-08-imac-27-inch-5k-2015-2017-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-randburg",
+      "name": "iphone-repair-randburg--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Randburg",
+      "button": "LEARN_MORE",
+      "image": "2026-12-09-iphone-repair-randburg.jpg"
     }
   ],
   "credits": {
@@ -944,6 +954,7 @@
     "apple-watch-logic-board-repair-near-rosewood-park-south-view--watch",
     "apple-repair-dainfern-lonehill--iphone",
     "iphone-repair-pretoria--iphone",
-    "apple-repair-douglasdale--ipad"
+    "apple-repair-douglasdale--ipad",
+    "iphone-repair-randburg--iphone"
   ]
 }
