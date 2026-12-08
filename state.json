@@ -41,7 +41,8 @@
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
       "https://iassist.net.za/pages/imac-21-5-inch-2017-2019-repair",
       "https://iassist.net.za/pages/imac-24-inch-m-series-repair",
-      "https://iassist.net.za/pages/imac-27-inch-2013-2014-repair"
+      "https://iassist.net.za/pages/imac-27-inch-2013-2014-repair",
+      "https://iassist.net.za/pages/imac-27-inch-2015-2017-repair"
     ],
     "watch": [
       "https://iassist.net.za/pages/apple-watch-back-glass-repair",
@@ -880,18 +881,28 @@
       "headline": "iPad Repairs for Douglasdale",
       "button": "LEARN_MORE",
       "image": "2026-12-08-ipad-repair-douglasdale.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "group": "desktop",
+      "page": "https://iassist.net.za/pages/imac-27-inch-2015-2017-repair",
+      "name": "imac-27-inch-2015-2017-repair",
+      "writer": "bank",
+      "headline": "iMac 27-inch 5K 2015-2017 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-08-imac-27-inch-5k-2015-2017-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -126,
-    "playstation": 12,
-    "ipad": -32,
-    "controllers": 12,
-    "macbook": -18,
-    "xbox": 12,
-    "watch": -16,
-    "switch": 12,
-    "desktop": 144
+    "iphone": -63,
+    "playstation": 27,
+    "ipad": 26,
+    "controllers": 27,
+    "macbook": 33,
+    "xbox": 27,
+    "watch": 13,
+    "switch": 27,
+    "desktop": -117
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
