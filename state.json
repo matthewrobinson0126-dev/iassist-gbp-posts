@@ -26,7 +26,8 @@
       "https://iassist.net.za/pages/ipad-7th-gen-repair",
       "https://iassist.net.za/pages/ipad-8th-gen-repair",
       "https://iassist.net.za/pages/ipad-9th-gen-repair",
-      "https://iassist.net.za/pages/ipad-air-11-m2-repair"
+      "https://iassist.net.za/pages/ipad-air-11-m2-repair",
+      "https://iassist.net.za/pages/ipad-air-11-m3-repair"
     ],
     "macbook": [
       "https://iassist.net.za/pages/macbook-air-11-inch-repair",
@@ -901,18 +902,28 @@
       "headline": "iPhone Repairs for Randburg",
       "button": "LEARN_MORE",
       "image": "2026-12-09-iphone-repair-randburg.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "group": "ipad",
+      "page": "https://iassist.net.za/pages/ipad-air-11-m3-repair",
+      "name": "ipad-air-11-m3-repair",
+      "writer": "bank",
+      "headline": "iPad Air 11-inch M3 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-09-ipad-air-11-inch-m3-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -63,
-    "playstation": 27,
-    "ipad": 26,
-    "controllers": 27,
-    "macbook": 33,
-    "xbox": 27,
-    "watch": 13,
-    "switch": 27,
-    "desktop": -117
+    "iphone": 0,
+    "playstation": 42,
+    "ipad": -210,
+    "controllers": 42,
+    "macbook": 84,
+    "xbox": 42,
+    "watch": 42,
+    "switch": 42,
+    "desktop": -84
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
