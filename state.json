@@ -36,7 +36,8 @@
       "https://iassist.net.za/pages/macbook-air-charging-port-repair",
       "https://iassist.net.za/pages/macbook-air-data-recovery",
       "https://iassist.net.za/pages/macbook-air-fan-thermal-service",
-      "https://iassist.net.za/pages/macbook-air-hinge-housing-repair"
+      "https://iassist.net.za/pages/macbook-air-hinge-housing-repair",
+      "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -922,18 +923,28 @@
       "headline": "MacBook Repairs in the Eastern Cape",
       "button": "LEARN_MORE",
       "image": "2026-12-10-macbook-repair-eastern-cape.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair",
+      "name": "macbook-air-intel-2013-2017-repair",
+      "writer": "bank",
+      "headline": "MacBook Air A1466 Repair",
+      "button": "CALL",
+      "image": "2026-12-10-macbook-air-a1466-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 0,
-    "playstation": 42,
-    "ipad": -210,
-    "controllers": 42,
-    "macbook": 84,
-    "xbox": 42,
-    "watch": 42,
-    "switch": 42,
-    "desktop": -84
+    "iphone": 63,
+    "playstation": 57,
+    "ipad": -152,
+    "controllers": 57,
+    "macbook": -159,
+    "xbox": 57,
+    "watch": 71,
+    "switch": 57,
+    "desktop": -51
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
