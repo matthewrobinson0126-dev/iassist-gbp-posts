@@ -912,6 +912,16 @@
       "headline": "iPad Air 11-inch M3 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-09-ipad-air-11-inch-m3-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-eastern-cape",
+      "name": "apple-repair-eastern-cape--macbook",
+      "writer": "bank",
+      "headline": "MacBook Repairs in the Eastern Cape",
+      "button": "LEARN_MORE",
+      "image": "2026-12-10-macbook-repair-eastern-cape.jpg"
     }
   ],
   "credits": {
@@ -966,6 +976,7 @@
     "apple-repair-dainfern-lonehill--iphone",
     "iphone-repair-pretoria--iphone",
     "apple-repair-douglasdale--ipad",
-    "iphone-repair-randburg--iphone"
+    "iphone-repair-randburg--iphone",
+    "apple-repair-eastern-cape--macbook"
   ]
 }
