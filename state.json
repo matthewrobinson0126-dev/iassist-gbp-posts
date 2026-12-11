@@ -11,7 +11,8 @@
       "https://iassist.net.za/pages/iphone-12-repair",
       "https://iassist.net.za/pages/iphone-13-mini-repair",
       "https://iassist.net.za/pages/iphone-13-pro-max-repair",
-      "https://iassist.net.za/pages/iphone-13-pro-repair"
+      "https://iassist.net.za/pages/iphone-13-pro-repair",
+      "https://iassist.net.za/pages/iphone-13-repair"
     ],
     "playstation": [
       "https://iassist.net.za/pages/playstation-repairs",
@@ -943,18 +944,28 @@
       "headline": "iPhone Repairs for Randpark Ridge",
       "button": "LEARN_MORE",
       "image": "2026-12-11-iphone-repair-randpark-ridge.jpg"
+    },
+    {
+      "date": "2026-12-12",
+      "group": "iphone",
+      "page": "https://iassist.net.za/pages/iphone-13-repair",
+      "name": "iphone-13-repair",
+      "writer": "bank",
+      "headline": "iPhone 13 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-12-iphone-13-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 63,
-    "playstation": 57,
-    "ipad": -152,
-    "controllers": 57,
-    "macbook": -159,
-    "xbox": 57,
-    "watch": 71,
-    "switch": 57,
-    "desktop": -51
+    "iphone": -168,
+    "playstation": 72,
+    "ipad": -94,
+    "controllers": 72,
+    "macbook": -108,
+    "xbox": 72,
+    "watch": 100,
+    "switch": 72,
+    "desktop": -18
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
