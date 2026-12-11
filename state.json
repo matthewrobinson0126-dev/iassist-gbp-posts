@@ -933,6 +933,16 @@
       "headline": "MacBook Air A1466 Repair",
       "button": "CALL",
       "image": "2026-12-10-macbook-air-a1466-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-11",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-randpark-ridge",
+      "name": "iphone-repair-randpark-ridge--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Randpark Ridge",
+      "button": "LEARN_MORE",
+      "image": "2026-12-11-iphone-repair-randpark-ridge.jpg"
     }
   ],
   "credits": {
@@ -988,6 +998,7 @@
     "iphone-repair-pretoria--iphone",
     "apple-repair-douglasdale--ipad",
     "iphone-repair-randburg--iphone",
-    "apple-repair-eastern-cape--macbook"
+    "apple-repair-eastern-cape--macbook",
+    "iphone-repair-randpark-ridge--iphone"
   ]
 }
