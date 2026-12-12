@@ -954,6 +954,16 @@
       "headline": "iPhone 13 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-12-iphone-13-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-12",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation",
+      "name": "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Glass Replacement Near Tambo Memorial",
+      "button": "LEARN_MORE",
+      "image": "2026-12-12-apple-watch-glass-replacement-near-tambo-memorial.jpg"
     }
   ],
   "credits": {
@@ -1010,6 +1020,7 @@
     "apple-repair-douglasdale--ipad",
     "iphone-repair-randburg--iphone",
     "apple-repair-eastern-cape--macbook",
-    "iphone-repair-randpark-ridge--iphone"
+    "iphone-repair-randpark-ridge--iphone",
+    "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch"
   ]
 }
