@@ -51,7 +51,8 @@
       "https://iassist.net.za/pages/apple-watch-back-glass-repair",
       "https://iassist.net.za/pages/apple-watch-band-repair",
       "https://iassist.net.za/pages/apple-watch-battery-replacement",
-      "https://iassist.net.za/pages/apple-watch-button-repair"
+      "https://iassist.net.za/pages/apple-watch-button-repair",
+      "https://iassist.net.za/pages/apple-watch-charging-repair"
     ],
     "controllers": [
       "https://iassist.net.za/pages/controller-repairs",
@@ -964,18 +965,28 @@
       "headline": "Apple Watch Glass Replacement Near Tambo Memorial",
       "button": "LEARN_MORE",
       "image": "2026-12-12-apple-watch-glass-replacement-near-tambo-memorial.jpg"
+    },
+    {
+      "date": "2026-12-12",
+      "group": "watch",
+      "page": "https://iassist.net.za/pages/apple-watch-charging-repair",
+      "name": "apple-watch-charging-repair",
+      "writer": "bank",
+      "headline": "Apple Watch Charging Coil Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-12-apple-watch-charging-coil-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -168,
-    "playstation": 72,
-    "ipad": -94,
-    "controllers": 72,
-    "macbook": -108,
-    "xbox": 72,
-    "watch": 100,
-    "switch": 72,
-    "desktop": -18
+    "iphone": -105,
+    "playstation": 87,
+    "ipad": -36,
+    "controllers": 87,
+    "macbook": -57,
+    "xbox": 87,
+    "watch": -165,
+    "switch": 87,
+    "desktop": 15
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
