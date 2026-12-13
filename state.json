@@ -975,6 +975,16 @@
       "headline": "Apple Watch Charging Coil Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-12-apple-watch-charging-coil-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-edenvale",
+      "name": "apple-repair-edenvale--watch",
+      "writer": "bank",
+      "headline": "Apple Watch Repairs for Edenvale",
+      "button": "LEARN_MORE",
+      "image": "2026-12-13-apple-watch-repair-edenvale.jpg"
     }
   ],
   "credits": {
@@ -1032,6 +1042,7 @@
     "iphone-repair-randburg--iphone",
     "apple-repair-eastern-cape--macbook",
     "iphone-repair-randpark-ridge--iphone",
-    "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch"
+    "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch",
+    "apple-repair-edenvale--watch"
   ]
 }
