@@ -17,7 +17,8 @@
     "playstation": [
       "https://iassist.net.za/pages/playstation-repairs",
       "https://iassist.net.za/pages/ps4-blue-light-repair",
-      "https://iassist.net.za/pages/ps4-disc-drive-repair"
+      "https://iassist.net.za/pages/ps4-disc-drive-repair",
+      "https://iassist.net.za/pages/ps4-hdmi-port-repair"
     ],
     "ipad": [
       "https://iassist.net.za/pages/ipad-10th-gen-repair",
@@ -985,18 +986,28 @@
       "headline": "Apple Watch Repairs for Edenvale",
       "button": "LEARN_MORE",
       "image": "2026-12-13-apple-watch-repair-edenvale.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "group": "playstation",
+      "page": "https://iassist.net.za/pages/ps4-hdmi-port-repair",
+      "name": "ps4-hdmi-port-repair",
+      "writer": "bank",
+      "headline": "PS4 HDMI Port Repair",
+      "button": "CALL",
+      "image": "2026-12-13-ps4-hdmi-port-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -105,
-    "playstation": 87,
-    "ipad": -36,
-    "controllers": 87,
-    "macbook": -57,
-    "xbox": 87,
-    "watch": -165,
-    "switch": 87,
-    "desktop": 15
+    "iphone": -42,
+    "playstation": -192,
+    "ipad": 22,
+    "controllers": 102,
+    "macbook": -6,
+    "xbox": 102,
+    "watch": -136,
+    "switch": 102,
+    "desktop": 48
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
