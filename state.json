@@ -57,7 +57,8 @@
     ],
     "controllers": [
       "https://iassist.net.za/pages/controller-repairs",
-      "https://iassist.net.za/pages/joy-con-drift-repair"
+      "https://iassist.net.za/pages/joy-con-drift-repair",
+      "https://iassist.net.za/pages/ps5-controller-drift-repair"
     ],
     "xbox": [
       "https://iassist.net.za/pages/xbox-one-hard-drive-repair",
@@ -1006,18 +1007,28 @@
       "headline": "iPhone Repairs for Rivonia",
       "button": "LEARN_MORE",
       "image": "2026-12-14-iphone-repair-rivonia.jpg"
+    },
+    {
+      "date": "2026-12-15",
+      "group": "controllers",
+      "page": "https://iassist.net.za/pages/ps5-controller-drift-repair",
+      "name": "ps5-controller-drift-repair",
+      "writer": "bank",
+      "headline": "PS5 Controller Drift Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-15-ps5-controller-drift-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -42,
-    "playstation": -192,
-    "ipad": 22,
-    "controllers": 102,
-    "macbook": -6,
-    "xbox": 102,
-    "watch": -136,
-    "switch": 102,
-    "desktop": 48
+    "iphone": 21,
+    "playstation": -177,
+    "ipad": 80,
+    "controllers": -177,
+    "macbook": 45,
+    "xbox": 117,
+    "watch": -107,
+    "switch": 117,
+    "desktop": 81
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
