@@ -996,6 +996,16 @@
       "headline": "PS4 HDMI Port Repair",
       "button": "CALL",
       "image": "2026-12-13-ps4-hdmi-port-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-14",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-rivonia",
+      "name": "iphone-repair-rivonia--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Rivonia",
+      "button": "LEARN_MORE",
+      "image": "2026-12-14-iphone-repair-rivonia.jpg"
     }
   ],
   "credits": {
@@ -1054,6 +1064,7 @@
     "apple-repair-eastern-cape--macbook",
     "iphone-repair-randpark-ridge--iphone",
     "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch",
-    "apple-repair-edenvale--watch"
+    "apple-repair-edenvale--watch",
+    "iphone-repair-rivonia--iphone"
   ]
 }
