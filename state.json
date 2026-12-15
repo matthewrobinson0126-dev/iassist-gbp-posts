@@ -1017,6 +1017,16 @@
       "headline": "PS5 Controller Drift Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-15-ps5-controller-drift-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-15",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-fourways",
+      "name": "apple-repair-fourways--desktop",
+      "writer": "bank",
+      "headline": "iMac & Mac mini Repairs for Fourways",
+      "button": "LEARN_MORE",
+      "image": "2026-12-15-imac-and-mac-mini-repair-fourways.jpg"
     }
   ],
   "credits": {
@@ -1076,6 +1086,7 @@
     "iphone-repair-randpark-ridge--iphone",
     "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch",
     "apple-repair-edenvale--watch",
-    "iphone-repair-rivonia--iphone"
+    "iphone-repair-rivonia--iphone",
+    "apple-repair-fourways--desktop"
   ]
 }
