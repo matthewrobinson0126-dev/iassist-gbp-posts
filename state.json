@@ -12,7 +12,8 @@
       "https://iassist.net.za/pages/iphone-13-mini-repair",
       "https://iassist.net.za/pages/iphone-13-pro-max-repair",
       "https://iassist.net.za/pages/iphone-13-pro-repair",
-      "https://iassist.net.za/pages/iphone-13-repair"
+      "https://iassist.net.za/pages/iphone-13-repair",
+      "https://iassist.net.za/pages/iphone-14-plus-repair"
     ],
     "playstation": [
       "https://iassist.net.za/pages/playstation-repairs",
@@ -1048,18 +1049,28 @@
       "headline": "Apple Watch Battery Replacement Near Norwood Mall",
       "button": "LEARN_MORE",
       "image": "2026-12-16-apple-watch-battery-replacement-near-norwood-mall.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "group": "iphone",
+      "page": "https://iassist.net.za/pages/iphone-14-plus-repair",
+      "name": "iphone-14-plus-repair",
+      "writer": "bank",
+      "headline": "iPhone 14 Plus Repair",
+      "button": "CALL",
+      "image": "2026-12-16-iphone-14-plus-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 84,
-    "playstation": -162,
-    "ipad": -156,
-    "controllers": -162,
-    "macbook": 96,
-    "xbox": 132,
-    "watch": -78,
-    "switch": 132,
-    "desktop": 114
+    "iphone": -147,
+    "playstation": -147,
+    "ipad": -98,
+    "controllers": -147,
+    "macbook": 147,
+    "xbox": 147,
+    "watch": -49,
+    "switch": 147,
+    "desktop": 147
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
