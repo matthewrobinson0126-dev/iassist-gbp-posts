@@ -29,7 +29,8 @@
       "https://iassist.net.za/pages/ipad-8th-gen-repair",
       "https://iassist.net.za/pages/ipad-9th-gen-repair",
       "https://iassist.net.za/pages/ipad-air-11-m2-repair",
-      "https://iassist.net.za/pages/ipad-air-11-m3-repair"
+      "https://iassist.net.za/pages/ipad-air-11-m3-repair",
+      "https://iassist.net.za/pages/ipad-air-11-m4-repair"
     ],
     "macbook": [
       "https://iassist.net.za/pages/macbook-air-11-inch-repair",
@@ -1027,18 +1028,28 @@
       "headline": "iMac & Mac mini Repairs for Fourways",
       "button": "LEARN_MORE",
       "image": "2026-12-15-imac-and-mac-mini-repair-fourways.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "group": "ipad",
+      "page": "https://iassist.net.za/pages/ipad-air-11-m4-repair",
+      "name": "ipad-air-11-m4-repair",
+      "writer": "bank",
+      "headline": "iPad Air 11-inch M4 Repair",
+      "button": "CALL",
+      "image": "2026-12-16-ipad-air-11-inch-m4-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 21,
-    "playstation": -177,
-    "ipad": 80,
-    "controllers": -177,
-    "macbook": 45,
-    "xbox": 117,
-    "watch": -107,
-    "switch": 117,
-    "desktop": 81
+    "iphone": 84,
+    "playstation": -162,
+    "ipad": -156,
+    "controllers": -162,
+    "macbook": 96,
+    "xbox": 132,
+    "watch": -78,
+    "switch": 132,
+    "desktop": 114
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
