@@ -1038,6 +1038,16 @@
       "headline": "iPad Air 11-inch M4 Repair",
       "button": "CALL",
       "image": "2026-12-16-ipad-air-11-inch-m4-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-battery-replacement-near-norwood-mall-norwood",
+      "name": "apple-watch-battery-replacement-near-norwood-mall-norwood--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Battery Replacement Near Norwood Mall",
+      "button": "LEARN_MORE",
+      "image": "2026-12-16-apple-watch-battery-replacement-near-norwood-mall.jpg"
     }
   ],
   "credits": {
@@ -1098,6 +1108,7 @@
     "apple-watch-glass-replacement-near-tambo-memorial-hospital-plantation--watch",
     "apple-repair-edenvale--watch",
     "iphone-repair-rivonia--iphone",
-    "apple-repair-fourways--desktop"
+    "apple-repair-fourways--desktop",
+    "apple-watch-battery-replacement-near-norwood-mall-norwood--watch"
   ]
 }
