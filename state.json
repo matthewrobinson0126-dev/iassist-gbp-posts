@@ -1059,6 +1059,16 @@
       "headline": "iPhone 14 Plus Repair",
       "button": "CALL",
       "image": "2026-12-16-iphone-14-plus-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-roodepoort",
+      "name": "iphone-repair-roodepoort--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Roodepoort",
+      "button": "LEARN_MORE",
+      "image": "2026-12-16-iphone-repair-roodepoort.jpg"
     }
   ],
   "credits": {
@@ -1120,6 +1130,7 @@
     "apple-repair-edenvale--watch",
     "iphone-repair-rivonia--iphone",
     "apple-repair-fourways--desktop",
-    "apple-watch-battery-replacement-near-norwood-mall-norwood--watch"
+    "apple-watch-battery-replacement-near-norwood-mall-norwood--watch",
+    "iphone-repair-roodepoort--iphone"
   ]
 }
