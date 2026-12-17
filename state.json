@@ -41,7 +41,8 @@
       "https://iassist.net.za/pages/macbook-air-data-recovery",
       "https://iassist.net.za/pages/macbook-air-fan-thermal-service",
       "https://iassist.net.za/pages/macbook-air-hinge-housing-repair",
-      "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair"
+      "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair",
+      "https://iassist.net.za/pages/macbook-air-intel-2018-2020-repair"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -1069,18 +1070,28 @@
       "headline": "iPhone Repairs for Roodepoort",
       "button": "LEARN_MORE",
       "image": "2026-12-16-iphone-repair-roodepoort.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-intel-2018-2020-repair",
+      "name": "macbook-air-intel-2018-2020-repair",
+      "writer": "bank",
+      "headline": "MacBook Air A1932 A2179 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-17-macbook-air-a1932-a2179-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -147,
-    "playstation": -147,
-    "ipad": -98,
-    "controllers": -147,
-    "macbook": 147,
-    "xbox": 147,
-    "watch": -49,
-    "switch": 147,
-    "desktop": 147
+    "iphone": -84,
+    "playstation": -132,
+    "ipad": -40,
+    "controllers": -132,
+    "macbook": -96,
+    "xbox": 162,
+    "watch": -20,
+    "switch": 162,
+    "desktop": 180
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
