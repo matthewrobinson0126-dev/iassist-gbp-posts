@@ -1101,6 +1101,16 @@
       "headline": "iMac 27-inch 5K 2019-2020 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-18-imac-27-inch-5k-2019-2020-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-free-state",
+      "name": "apple-repair-free-state--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs in the Free State",
+      "button": "LEARN_MORE",
+      "image": "2026-12-18-iphone-repair-free-state.jpg"
     }
   ],
   "credits": {
@@ -1164,6 +1174,7 @@
     "apple-repair-fourways--desktop",
     "apple-watch-battery-replacement-near-norwood-mall-norwood--watch",
     "iphone-repair-roodepoort--iphone",
-    "apple-watch-software-repair-near-coleraine-park-river-club--watch"
+    "apple-watch-software-repair-near-coleraine-park-river-club--watch",
+    "apple-repair-free-state--iphone"
   ]
 }
