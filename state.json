@@ -1122,6 +1122,16 @@
       "headline": "Xbox One Power Supply Repair",
       "button": "CALL",
       "image": "2026-12-19-xbox-one-power-supply-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-rooihuiskraal",
+      "name": "iphone-repair-rooihuiskraal--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Rooihuiskraal",
+      "button": "LEARN_MORE",
+      "image": "2026-12-19-iphone-repair-rooihuiskraal.jpg"
     }
   ],
   "credits": {
@@ -1186,6 +1196,7 @@
     "apple-watch-battery-replacement-near-norwood-mall-norwood--watch",
     "iphone-repair-roodepoort--iphone",
     "apple-watch-software-repair-near-coleraine-park-river-club--watch",
-    "apple-repair-free-state--iphone"
+    "apple-repair-free-state--iphone",
+    "iphone-repair-rooihuiskraal--iphone"
   ]
 }
