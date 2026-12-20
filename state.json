@@ -1143,6 +1143,16 @@
       "headline": "Switch Charging Port Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-20-switch-charging-port-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-20",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-gauteng",
+      "name": "apple-repair-gauteng--ipad",
+      "writer": "bank",
+      "headline": "iPad Repairs Across Gauteng",
+      "button": "LEARN_MORE",
+      "image": "2026-12-20-ipad-repair-gauteng.jpg"
     }
   ],
   "credits": {
@@ -1208,6 +1218,7 @@
     "iphone-repair-roodepoort--iphone",
     "apple-watch-software-repair-near-coleraine-park-river-club--watch",
     "apple-repair-free-state--iphone",
-    "iphone-repair-rooihuiskraal--iphone"
+    "iphone-repair-rooihuiskraal--iphone",
+    "apple-repair-gauteng--ipad"
   ]
 }
