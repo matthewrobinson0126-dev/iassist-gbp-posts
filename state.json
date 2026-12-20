@@ -71,7 +71,8 @@
     ],
     "switch": [
       "https://iassist.net.za/pages/nintendo-switch-repairs",
-      "https://iassist.net.za/pages/switch-2-repair"
+      "https://iassist.net.za/pages/switch-2-repair",
+      "https://iassist.net.za/pages/switch-charging-port-repair"
     ]
   },
   "history": [
@@ -1132,18 +1133,28 @@
       "headline": "iPhone Repairs for Rooihuiskraal",
       "button": "LEARN_MORE",
       "image": "2026-12-19-iphone-repair-rooihuiskraal.jpg"
+    },
+    {
+      "date": "2026-12-20",
+      "group": "switch",
+      "page": "https://iassist.net.za/pages/switch-charging-port-repair",
+      "name": "switch-charging-port-repair",
+      "writer": "bank",
+      "headline": "Switch Charging Port Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-20-switch-charging-port-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 42,
-    "playstation": -102,
-    "ipad": 76,
-    "controllers": -102,
-    "macbook": 6,
-    "xbox": -102,
-    "watch": 38,
-    "switch": 192,
-    "desktop": -48
+    "iphone": 105,
+    "playstation": -87,
+    "ipad": 134,
+    "controllers": -87,
+    "macbook": 57,
+    "xbox": -87,
+    "watch": 67,
+    "switch": -87,
+    "desktop": -15
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
