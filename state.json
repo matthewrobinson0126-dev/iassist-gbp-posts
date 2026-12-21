@@ -1164,6 +1164,16 @@
       "headline": "iPad Air 11-inch Repair",
       "button": "BOOK",
       "image": "2026-12-21-ipad-air-11-inch-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-rosebank",
+      "name": "iphone-repair-rosebank--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Rosebank",
+      "button": "LEARN_MORE",
+      "image": "2026-12-21-iphone-repair-rosebank.jpg"
     }
   ],
   "credits": {
@@ -1230,6 +1240,7 @@
     "apple-watch-software-repair-near-coleraine-park-river-club--watch",
     "apple-repair-free-state--iphone",
     "iphone-repair-rooihuiskraal--iphone",
-    "apple-repair-gauteng--ipad"
+    "apple-repair-gauteng--ipad",
+    "iphone-repair-rosebank--iphone"
   ]
 }
