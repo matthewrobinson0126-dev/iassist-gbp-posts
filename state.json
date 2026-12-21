@@ -31,7 +31,8 @@
       "https://iassist.net.za/pages/ipad-9th-gen-repair",
       "https://iassist.net.za/pages/ipad-air-11-m2-repair",
       "https://iassist.net.za/pages/ipad-air-11-m3-repair",
-      "https://iassist.net.za/pages/ipad-air-11-m4-repair"
+      "https://iassist.net.za/pages/ipad-air-11-m4-repair",
+      "https://iassist.net.za/pages/ipad-air-11-repair"
     ],
     "macbook": [
       "https://iassist.net.za/pages/macbook-air-11-inch-repair",
@@ -1153,18 +1154,28 @@
       "headline": "iPad Repairs Across Gauteng",
       "button": "LEARN_MORE",
       "image": "2026-12-20-ipad-repair-gauteng.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "group": "ipad",
+      "page": "https://iassist.net.za/pages/ipad-air-11-repair",
+      "name": "ipad-air-11-repair",
+      "writer": "bank",
+      "headline": "iPad Air 11-inch Repair",
+      "button": "BOOK",
+      "image": "2026-12-21-ipad-air-11-inch-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 105,
-    "playstation": -87,
-    "ipad": 134,
-    "controllers": -87,
-    "macbook": 57,
-    "xbox": -87,
-    "watch": 67,
-    "switch": -87,
-    "desktop": -15
+    "iphone": 168,
+    "playstation": -72,
+    "ipad": -102,
+    "controllers": -72,
+    "macbook": 108,
+    "xbox": -72,
+    "watch": 96,
+    "switch": -72,
+    "desktop": 18
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
