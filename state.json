@@ -1185,6 +1185,16 @@
       "headline": "iPhone 14 Pro Max Repair",
       "button": "CALL",
       "image": "2026-12-22-iphone-14-pro-max-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-speaker-repair-near-design-quarter-magaliessig",
+      "name": "apple-watch-speaker-repair-near-design-quarter-magaliessig--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Speaker Repair Near Design Quarter",
+      "button": "LEARN_MORE",
+      "image": "2026-12-22-apple-watch-speaker-repair-near-design-quarter.jpg"
     }
   ],
   "credits": {
@@ -1252,6 +1262,7 @@
     "apple-repair-free-state--iphone",
     "iphone-repair-rooihuiskraal--iphone",
     "apple-repair-gauteng--ipad",
-    "iphone-repair-rosebank--iphone"
+    "iphone-repair-rosebank--iphone",
+    "apple-watch-speaker-repair-near-design-quarter-magaliessig--watch"
   ]
 }
