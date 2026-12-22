@@ -13,7 +13,8 @@
       "https://iassist.net.za/pages/iphone-13-pro-max-repair",
       "https://iassist.net.za/pages/iphone-13-pro-repair",
       "https://iassist.net.za/pages/iphone-13-repair",
-      "https://iassist.net.za/pages/iphone-14-plus-repair"
+      "https://iassist.net.za/pages/iphone-14-plus-repair",
+      "https://iassist.net.za/pages/iphone-14-pro-max-repair"
     ],
     "playstation": [
       "https://iassist.net.za/pages/playstation-repairs",
@@ -1174,18 +1175,28 @@
       "headline": "iPhone Repairs for Rosebank",
       "button": "LEARN_MORE",
       "image": "2026-12-21-iphone-repair-rosebank.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "group": "iphone",
+      "page": "https://iassist.net.za/pages/iphone-14-pro-max-repair",
+      "name": "iphone-14-pro-max-repair",
+      "writer": "bank",
+      "headline": "iPhone 14 Pro Max Repair",
+      "button": "CALL",
+      "image": "2026-12-22-iphone-14-pro-max-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 168,
-    "playstation": -72,
-    "ipad": -102,
-    "controllers": -72,
-    "macbook": 108,
-    "xbox": -72,
-    "watch": 96,
-    "switch": -72,
-    "desktop": 18
+    "iphone": -63,
+    "playstation": -57,
+    "ipad": -44,
+    "controllers": -57,
+    "macbook": 159,
+    "xbox": -57,
+    "watch": 125,
+    "switch": -57,
+    "desktop": 51
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
