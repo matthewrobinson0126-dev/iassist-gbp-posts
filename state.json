@@ -44,7 +44,8 @@
       "https://iassist.net.za/pages/macbook-air-fan-thermal-service",
       "https://iassist.net.za/pages/macbook-air-hinge-housing-repair",
       "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair",
-      "https://iassist.net.za/pages/macbook-air-intel-2018-2020-repair"
+      "https://iassist.net.za/pages/macbook-air-intel-2018-2020-repair",
+      "https://iassist.net.za/pages/macbook-air-keyboard-repair"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -1195,18 +1196,28 @@
       "headline": "Apple Watch Speaker Repair Near Design Quarter",
       "button": "LEARN_MORE",
       "image": "2026-12-22-apple-watch-speaker-repair-near-design-quarter.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-keyboard-repair",
+      "name": "macbook-air-keyboard-repair",
+      "writer": "bank",
+      "headline": "MacBook Air Keyboard Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-23-macbook-air-keyboard-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -63,
-    "playstation": -57,
-    "ipad": -44,
-    "controllers": -57,
-    "macbook": 159,
-    "xbox": -57,
-    "watch": 125,
-    "switch": -57,
-    "desktop": 51
+    "iphone": 0,
+    "playstation": -42,
+    "ipad": 14,
+    "controllers": -42,
+    "macbook": -84,
+    "xbox": -42,
+    "watch": 154,
+    "switch": -42,
+    "desktop": 84
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
