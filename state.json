@@ -1206,6 +1206,16 @@
       "headline": "MacBook Air Keyboard Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-23-macbook-air-keyboard-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-repair-near-woodlands-park-hurlingham-manor",
+      "name": "apple-watch-repair-near-woodlands-park-hurlingham-manor--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Repair Near Woodlands Park",
+      "button": "LEARN_MORE",
+      "image": "2026-12-23-apple-watch-repair-near-woodlands-park.jpg"
     }
   ],
   "credits": {
@@ -1274,6 +1284,7 @@
     "iphone-repair-rooihuiskraal--iphone",
     "apple-repair-gauteng--ipad",
     "iphone-repair-rosebank--iphone",
-    "apple-watch-speaker-repair-near-design-quarter-magaliessig--watch"
+    "apple-watch-speaker-repair-near-design-quarter-magaliessig--watch",
+    "apple-watch-repair-near-woodlands-park-hurlingham-manor--watch"
   ]
 }
