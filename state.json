@@ -60,7 +60,8 @@
       "https://iassist.net.za/pages/apple-watch-band-repair",
       "https://iassist.net.za/pages/apple-watch-battery-replacement",
       "https://iassist.net.za/pages/apple-watch-button-repair",
-      "https://iassist.net.za/pages/apple-watch-charging-repair"
+      "https://iassist.net.za/pages/apple-watch-charging-repair",
+      "https://iassist.net.za/pages/apple-watch-digital-crown-repair"
     ],
     "controllers": [
       "https://iassist.net.za/pages/controller-repairs",
@@ -1216,18 +1217,28 @@
       "headline": "Apple Watch Repair Near Woodlands Park",
       "button": "LEARN_MORE",
       "image": "2026-12-23-apple-watch-repair-near-woodlands-park.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "group": "watch",
+      "page": "https://iassist.net.za/pages/apple-watch-digital-crown-repair",
+      "name": "apple-watch-digital-crown-repair",
+      "writer": "bank",
+      "headline": "Apple Watch Digital Crown Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-24-apple-watch-digital-crown-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 0,
-    "playstation": -42,
-    "ipad": 14,
-    "controllers": -42,
-    "macbook": -84,
-    "xbox": -42,
-    "watch": 154,
-    "switch": -42,
-    "desktop": 84
+    "iphone": 63,
+    "playstation": -27,
+    "ipad": 72,
+    "controllers": -27,
+    "macbook": -33,
+    "xbox": -27,
+    "watch": -111,
+    "switch": -27,
+    "desktop": 117
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
