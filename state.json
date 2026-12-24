@@ -1227,6 +1227,16 @@
       "headline": "Apple Watch Digital Crown Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-24-apple-watch-digital-crown-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-24",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-germiston",
+      "name": "apple-repair-germiston--macbook",
+      "writer": "bank",
+      "headline": "MacBook Repairs for Germiston",
+      "button": "LEARN_MORE",
+      "image": "2026-12-24-macbook-repair-germiston.jpg"
     }
   ],
   "credits": {
@@ -1296,6 +1306,7 @@
     "apple-repair-gauteng--ipad",
     "iphone-repair-rosebank--iphone",
     "apple-watch-speaker-repair-near-design-quarter-magaliessig--watch",
-    "apple-watch-repair-near-woodlands-park-hurlingham-manor--watch"
+    "apple-watch-repair-near-woodlands-park-hurlingham-manor--watch",
+    "apple-repair-germiston--macbook"
   ]
 }
