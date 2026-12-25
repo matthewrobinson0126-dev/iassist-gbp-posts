@@ -53,7 +53,8 @@
       "https://iassist.net.za/pages/imac-24-inch-m-series-repair",
       "https://iassist.net.za/pages/imac-27-inch-2013-2014-repair",
       "https://iassist.net.za/pages/imac-27-inch-2015-2017-repair",
-      "https://iassist.net.za/pages/imac-27-inch-2019-2020-repair"
+      "https://iassist.net.za/pages/imac-27-inch-2019-2020-repair",
+      "https://iassist.net.za/pages/imac-data-recovery"
     ],
     "watch": [
       "https://iassist.net.za/pages/apple-watch-back-glass-repair",
@@ -1237,18 +1238,28 @@
       "headline": "MacBook Repairs for Germiston",
       "button": "LEARN_MORE",
       "image": "2026-12-24-macbook-repair-germiston.jpg"
+    },
+    {
+      "date": "2026-12-25",
+      "group": "desktop",
+      "page": "https://iassist.net.za/pages/imac-data-recovery",
+      "name": "imac-data-recovery",
+      "writer": "bank",
+      "headline": "iMac Data Recovery",
+      "button": "LEARN_MORE",
+      "image": "2026-12-25-imac-data-recovery-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 63,
-    "playstation": -27,
-    "ipad": 72,
-    "controllers": -27,
-    "macbook": -33,
-    "xbox": -27,
-    "watch": -111,
-    "switch": -27,
-    "desktop": 117
+    "iphone": 126,
+    "playstation": -12,
+    "ipad": 130,
+    "controllers": -12,
+    "macbook": 18,
+    "xbox": -12,
+    "watch": -82,
+    "switch": -12,
+    "desktop": -144
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
