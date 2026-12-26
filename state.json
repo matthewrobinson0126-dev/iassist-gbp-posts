@@ -1269,6 +1269,16 @@
       "headline": "iPhone 14 Pro Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-26-iphone-14-pro-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-26",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-speaker-repair-near-bokkie-park-parkdene",
+      "name": "apple-watch-speaker-repair-near-bokkie-park-parkdene--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Speaker Repair Near Bokkie Park",
+      "button": "LEARN_MORE",
+      "image": "2026-12-26-apple-watch-speaker-repair-near-bokkie-park.jpg"
     }
   ],
   "credits": {
@@ -1340,6 +1350,7 @@
     "apple-watch-speaker-repair-near-design-quarter-magaliessig--watch",
     "apple-watch-repair-near-woodlands-park-hurlingham-manor--watch",
     "apple-repair-germiston--macbook",
-    "iphone-repair-ruimsig--iphone"
+    "iphone-repair-ruimsig--iphone",
+    "apple-watch-speaker-repair-near-bokkie-park-parkdene--watch"
   ]
 }
