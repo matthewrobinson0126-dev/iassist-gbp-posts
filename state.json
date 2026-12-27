@@ -1290,6 +1290,16 @@
       "headline": "iPad Air 13-inch M2 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-27-ipad-air-13-inch-m2-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-27",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-glen-marais",
+      "name": "apple-repair-glen-marais--watch",
+      "writer": "bank",
+      "headline": "Apple Watch Repairs for Glen Marais",
+      "button": "LEARN_MORE",
+      "image": "2026-12-27-apple-watch-repair-glen-marais.jpg"
     }
   ],
   "credits": {
@@ -1362,6 +1372,7 @@
     "apple-watch-repair-near-woodlands-park-hurlingham-manor--watch",
     "apple-repair-germiston--macbook",
     "iphone-repair-ruimsig--iphone",
-    "apple-watch-speaker-repair-near-bokkie-park-parkdene--watch"
+    "apple-watch-speaker-repair-near-bokkie-park-parkdene--watch",
+    "apple-repair-glen-marais--watch"
   ]
 }
