@@ -1311,6 +1311,16 @@
       "headline": "MacBook Air Liquid Damage Repair",
       "button": "BOOK",
       "image": "2026-12-28-macbook-air-liquid-damage-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-rynfield-serengeti",
+      "name": "iphone-repair-rynfield-serengeti--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Rynfield & Serengeti",
+      "button": "LEARN_MORE",
+      "image": "2026-12-28-iphone-repair-rynfield-serengeti.jpg"
     }
   ],
   "credits": {
@@ -1384,6 +1394,7 @@
     "apple-repair-germiston--macbook",
     "iphone-repair-ruimsig--iphone",
     "apple-watch-speaker-repair-near-bokkie-park-parkdene--watch",
-    "apple-repair-glen-marais--watch"
+    "apple-repair-glen-marais--watch",
+    "iphone-repair-rynfield-serengeti--iphone"
   ]
 }
