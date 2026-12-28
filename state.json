@@ -47,7 +47,8 @@
       "https://iassist.net.za/pages/macbook-air-hinge-housing-repair",
       "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair",
       "https://iassist.net.za/pages/macbook-air-intel-2018-2020-repair",
-      "https://iassist.net.za/pages/macbook-air-keyboard-repair"
+      "https://iassist.net.za/pages/macbook-air-keyboard-repair",
+      "https://iassist.net.za/pages/macbook-air-liquid-damage-repair"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -1300,18 +1301,28 @@
       "headline": "Apple Watch Repairs for Glen Marais",
       "button": "LEARN_MORE",
       "image": "2026-12-27-apple-watch-repair-glen-marais.jpg"
+    },
+    {
+      "date": "2026-12-28",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-liquid-damage-repair",
+      "name": "macbook-air-liquid-damage-repair",
+      "writer": "bank",
+      "headline": "MacBook Air Liquid Damage Repair",
+      "button": "BOOK",
+      "image": "2026-12-28-macbook-air-liquid-damage-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -42,
-    "playstation": 18,
-    "ipad": -48,
-    "controllers": 18,
-    "macbook": 120,
-    "xbox": 18,
-    "watch": -24,
-    "switch": 18,
-    "desktop": -78
+    "iphone": 21,
+    "playstation": 33,
+    "ipad": 10,
+    "controllers": 33,
+    "macbook": -123,
+    "xbox": 33,
+    "watch": 5,
+    "switch": 33,
+    "desktop": -45
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
