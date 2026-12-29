@@ -15,7 +15,8 @@
       "https://iassist.net.za/pages/iphone-13-repair",
       "https://iassist.net.za/pages/iphone-14-plus-repair",
       "https://iassist.net.za/pages/iphone-14-pro-max-repair",
-      "https://iassist.net.za/pages/iphone-14-pro-repair"
+      "https://iassist.net.za/pages/iphone-14-pro-repair",
+      "https://iassist.net.za/pages/iphone-14-repair"
     ],
     "playstation": [
       "https://iassist.net.za/pages/playstation-repairs",
@@ -1321,18 +1322,28 @@
       "headline": "iPhone Repairs for Rynfield & Serengeti",
       "button": "LEARN_MORE",
       "image": "2026-12-28-iphone-repair-rynfield-serengeti.jpg"
+    },
+    {
+      "date": "2026-12-29",
+      "group": "iphone",
+      "page": "https://iassist.net.za/pages/iphone-14-repair",
+      "name": "iphone-14-repair",
+      "writer": "bank",
+      "headline": "iPhone 14 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-29-iphone-14-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": 21,
-    "playstation": 33,
-    "ipad": 10,
-    "controllers": 33,
-    "macbook": -123,
-    "xbox": 33,
-    "watch": 5,
-    "switch": 33,
-    "desktop": -45
+    "iphone": -210,
+    "playstation": 48,
+    "ipad": 68,
+    "controllers": 48,
+    "macbook": -72,
+    "xbox": 48,
+    "watch": 34,
+    "switch": 48,
+    "desktop": -12
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
