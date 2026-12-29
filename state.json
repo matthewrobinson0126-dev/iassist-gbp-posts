@@ -1332,6 +1332,16 @@
       "headline": "iPhone 14 Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-29-iphone-14-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-29",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-glenvista-bassonia",
+      "name": "apple-repair-glenvista-bassonia--desktop",
+      "writer": "bank",
+      "headline": "iMac & Mac mini Repairs for Glenvista & Bassonia",
+      "button": "LEARN_MORE",
+      "image": "2026-12-29-imac-and-mac-mini-repair-glenvista-bassonia.jpg"
     }
   ],
   "credits": {
@@ -1406,6 +1416,7 @@
     "iphone-repair-ruimsig--iphone",
     "apple-watch-speaker-repair-near-bokkie-park-parkdene--watch",
     "apple-repair-glen-marais--watch",
-    "iphone-repair-rynfield-serengeti--iphone"
+    "iphone-repair-rynfield-serengeti--iphone",
+    "apple-repair-glenvista-bassonia--desktop"
   ]
 }
