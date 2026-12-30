@@ -36,7 +36,8 @@
       "https://iassist.net.za/pages/ipad-air-11-m3-repair",
       "https://iassist.net.za/pages/ipad-air-11-m4-repair",
       "https://iassist.net.za/pages/ipad-air-11-repair",
-      "https://iassist.net.za/pages/ipad-air-13-m2-repair"
+      "https://iassist.net.za/pages/ipad-air-13-m2-repair",
+      "https://iassist.net.za/pages/ipad-air-13-m3-repair"
     ],
     "macbook": [
       "https://iassist.net.za/pages/macbook-air-11-inch-repair",
@@ -1342,18 +1343,28 @@
       "headline": "iMac & Mac mini Repairs for Glenvista & Bassonia",
       "button": "LEARN_MORE",
       "image": "2026-12-29-imac-and-mac-mini-repair-glenvista-bassonia.jpg"
+    },
+    {
+      "date": "2026-12-30",
+      "group": "ipad",
+      "page": "https://iassist.net.za/pages/ipad-air-13-m3-repair",
+      "name": "ipad-air-13-m3-repair",
+      "writer": "bank",
+      "headline": "iPad Air 13-inch M3 Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-30-ipad-air-13-inch-m3-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -210,
-    "playstation": 48,
-    "ipad": 68,
-    "controllers": 48,
-    "macbook": -72,
-    "xbox": 48,
-    "watch": 34,
-    "switch": 48,
-    "desktop": -12
+    "iphone": -147,
+    "playstation": 63,
+    "ipad": -168,
+    "controllers": 63,
+    "macbook": -21,
+    "xbox": 63,
+    "watch": 63,
+    "switch": 63,
+    "desktop": 21
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
