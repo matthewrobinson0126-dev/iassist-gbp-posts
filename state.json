@@ -1374,6 +1374,16 @@
       "headline": "Apple Watch Glass Only Repair",
       "button": "LEARN_MORE",
       "image": "2026-12-31-apple-watch-glass-only-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "group": "areas",
+      "page": "https://iassist.net.za/blogs/locations/apple-watch-speaker-repair-near-raumarais-park-atholl-gardens",
+      "name": "apple-watch-speaker-repair-near-raumarais-park-atholl-gardens--watch",
+      "writer": "fallback",
+      "headline": "Apple Watch Speaker Repair, Atholl Gardens",
+      "button": "LEARN_MORE",
+      "image": "2026-12-31-apple-watch-speaker-repair-atholl-gardens.jpg"
     }
   ],
   "credits": {
@@ -1450,6 +1460,7 @@
     "apple-repair-glen-marais--watch",
     "iphone-repair-rynfield-serengeti--iphone",
     "apple-repair-glenvista-bassonia--desktop",
-    "iphone-repair-sandton--iphone"
+    "iphone-repair-sandton--iphone",
+    "apple-watch-speaker-repair-near-raumarais-park-atholl-gardens--watch"
   ]
 }
