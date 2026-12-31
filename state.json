@@ -67,7 +67,8 @@
       "https://iassist.net.za/pages/apple-watch-battery-replacement",
       "https://iassist.net.za/pages/apple-watch-button-repair",
       "https://iassist.net.za/pages/apple-watch-charging-repair",
-      "https://iassist.net.za/pages/apple-watch-digital-crown-repair"
+      "https://iassist.net.za/pages/apple-watch-digital-crown-repair",
+      "https://iassist.net.za/pages/apple-watch-glass-only-repair"
     ],
     "controllers": [
       "https://iassist.net.za/pages/controller-repairs",
@@ -1363,18 +1364,28 @@
       "headline": "iPhone Repairs for Sandton",
       "button": "LEARN_MORE",
       "image": "2026-12-30-iphone-repair-sandton.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "group": "watch",
+      "page": "https://iassist.net.za/pages/apple-watch-glass-only-repair",
+      "name": "apple-watch-glass-only-repair",
+      "writer": "bank",
+      "headline": "Apple Watch Glass Only Repair",
+      "button": "LEARN_MORE",
+      "image": "2026-12-31-apple-watch-glass-only-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -147,
-    "playstation": 63,
-    "ipad": -168,
-    "controllers": 63,
-    "macbook": -21,
-    "xbox": 63,
-    "watch": 63,
-    "switch": 63,
-    "desktop": 21
+    "iphone": -84,
+    "playstation": 78,
+    "ipad": -110,
+    "controllers": 78,
+    "macbook": 30,
+    "xbox": 78,
+    "watch": -202,
+    "switch": 78,
+    "desktop": 54
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
