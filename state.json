@@ -22,7 +22,8 @@
       "https://iassist.net.za/pages/playstation-repairs",
       "https://iassist.net.za/pages/ps4-blue-light-repair",
       "https://iassist.net.za/pages/ps4-disc-drive-repair",
-      "https://iassist.net.za/pages/ps4-hdmi-port-repair"
+      "https://iassist.net.za/pages/ps4-hdmi-port-repair",
+      "https://iassist.net.za/pages/ps4-power-supply-repair"
     ],
     "ipad": [
       "https://iassist.net.za/pages/ipad-10th-gen-repair",
@@ -1384,18 +1385,28 @@
       "headline": "Apple Watch Speaker Repair, Atholl Gardens",
       "button": "LEARN_MORE",
       "image": "2026-12-31-apple-watch-speaker-repair-atholl-gardens.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "group": "playstation",
+      "page": "https://iassist.net.za/pages/ps4-power-supply-repair",
+      "name": "ps4-power-supply-repair",
+      "writer": "bank",
+      "headline": "PS4 Power Supply Repair",
+      "button": "LEARN_MORE",
+      "image": "2027-01-01-ps4-power-supply-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -84,
-    "playstation": 78,
-    "ipad": -110,
-    "controllers": 78,
-    "macbook": 30,
-    "xbox": 78,
-    "watch": -202,
-    "switch": 78,
-    "desktop": 54
+    "iphone": -21,
+    "playstation": -201,
+    "ipad": -52,
+    "controllers": 93,
+    "macbook": 81,
+    "xbox": 93,
+    "watch": -173,
+    "switch": 93,
+    "desktop": 87
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
