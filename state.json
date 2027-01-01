@@ -1395,6 +1395,16 @@
       "headline": "PS4 Power Supply Repair",
       "button": "LEARN_MORE",
       "image": "2027-01-01-ps4-power-supply-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2027-01-01",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/apple-repair-greenstone-hill",
+      "name": "apple-repair-greenstone-hill--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Greenstone Hill",
+      "button": "LEARN_MORE",
+      "image": "2027-01-01-iphone-repair-greenstone-hill.jpg"
     }
   ],
   "credits": {
@@ -1472,6 +1482,7 @@
     "iphone-repair-rynfield-serengeti--iphone",
     "apple-repair-glenvista-bassonia--desktop",
     "iphone-repair-sandton--iphone",
-    "apple-watch-speaker-repair-near-raumarais-park-atholl-gardens--watch"
+    "apple-watch-speaker-repair-near-raumarais-park-atholl-gardens--watch",
+    "apple-repair-greenstone-hill--iphone"
   ]
 }
