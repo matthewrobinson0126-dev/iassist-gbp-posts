@@ -51,7 +51,8 @@
       "https://iassist.net.za/pages/macbook-air-intel-2013-2017-repair",
       "https://iassist.net.za/pages/macbook-air-intel-2018-2020-repair",
       "https://iassist.net.za/pages/macbook-air-keyboard-repair",
-      "https://iassist.net.za/pages/macbook-air-liquid-damage-repair"
+      "https://iassist.net.za/pages/macbook-air-liquid-damage-repair",
+      "https://iassist.net.za/pages/macbook-air-logic-board-repair"
     ],
     "desktop": [
       "https://iassist.net.za/pages/imac-21-5-inch-2013-2015-repair",
@@ -1405,18 +1406,28 @@
       "headline": "iPhone Repairs for Greenstone Hill",
       "button": "LEARN_MORE",
       "image": "2027-01-01-iphone-repair-greenstone-hill.jpg"
+    },
+    {
+      "date": "2027-01-02",
+      "group": "macbook",
+      "page": "https://iassist.net.za/pages/macbook-air-logic-board-repair",
+      "name": "macbook-air-logic-board-repair",
+      "writer": "bank",
+      "headline": "MacBook Air Logic Board Repair",
+      "button": "LEARN_MORE",
+      "image": "2027-01-02-macbook-air-logic-board-repair-johannesburg.jpg"
     }
   ],
   "credits": {
-    "iphone": -21,
-    "playstation": -201,
-    "ipad": -52,
-    "controllers": 93,
-    "macbook": 81,
-    "xbox": 93,
-    "watch": -173,
-    "switch": 93,
-    "desktop": 87
+    "iphone": 42,
+    "playstation": -186,
+    "ipad": 6,
+    "controllers": 108,
+    "macbook": -162,
+    "xbox": 108,
+    "watch": -144,
+    "switch": 108,
+    "desktop": 120
   },
   "areas_done": [
     "apple-repair-alberton--iphone",
