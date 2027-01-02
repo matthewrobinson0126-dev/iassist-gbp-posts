@@ -6,8 +6,10 @@ Button: Book
 ---
 You press the power button, the light pulses blue, and that's it. The TV stays black, and sometimes the console switches itself off.
 
-That's the PS4 "blue light of death". It's a symptom, not one fault. The cause can be the HDMI port, the HDMI chip, the hard drive, the power supply or the main processor. Guessing gets expensive, so our free diagnostic finds the part that has actually failed.
+That's the PS4 "blue light of death". It's a symptom, not one fault. The cause can be the HDMI port, the HDMI chip, the hard drive, the power supply or the main processor. Guessing gets expensive, so our diagnostic finds the part that has actually failed.
 
 HDMI port replacement starts from R1,200 (R1,400 on the PS4 Pro), the HDMI chip from R1,500, and a new 1TB hard drive from R1,800. That covers the original PS4, the Slim and the Pro.
 
 Repairs carry a 6-month warranty. Tap Book to get your PS4 checked.
+
+The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time.

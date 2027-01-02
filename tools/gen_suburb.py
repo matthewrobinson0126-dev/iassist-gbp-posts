@@ -87,9 +87,9 @@ SERVICE = {
 }
 
 TRUST = [
-    "Every repair starts with a free diagnostic, so you know what's wrong and what it costs before any work begins. Repairs carry a 6-month warranty.",
-    "The diagnostic is free, you get the price before we start, and every repair carries a 6-month warranty.",
-    "Every job starts with a free diagnostic and a clear price, and comes with a 6-month warranty.",
+    "Every repair starts with an assessment, so you know what's wrong and what it costs before any work begins. The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time. Repairs carry a 6-month warranty.",
+    "You get the price before we start, and every repair carries a 6-month warranty. The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time.",
+    "Every job starts with an assessment and a clear price, and comes with a 6-month warranty. The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time.",
 ]
 
 CLOSE = [
@@ -101,9 +101,9 @@ CLOSE = [
 SUBLINE = [
     "We collect from {area} for a flat R300",
     "{km} km away, or we collect for R300",
-    "Free diagnostic and a 6-month warranty",
+    "Free assessment with repair, 6-month warranty",
 ]
-SUBLINE_FAR = ["Courier collection anywhere in {area}", "Free diagnostic and a 6-month warranty"]
+SUBLINE_FAR = ["Courier collection anywhere in {area}", "Free assessment with repair, 6-month warranty"]
 
 
 def pick(options, key, salt):

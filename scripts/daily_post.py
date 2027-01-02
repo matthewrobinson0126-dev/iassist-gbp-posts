@@ -292,7 +292,7 @@ def write_with_claude(label, url, facts):
         messages=[{
             "role": "user",
             "content": f"Topic group: {label}\nPage: {url}\nTitle: {facts['title']}\n"
-                       f"Meta description: {facts['meta']}\n\nPage text:\n{facts['text']}",
+                       f"Meta description: {no_free_diagnostic(facts['meta'])}\n\nPage text:\n{facts['text']}",
         }],
     )
     if msg.stop_reason != "end_turn":
@@ -322,6 +322,18 @@ def read_bank(slug):
     }
 
 
+# Shop-wide terms (Matthew, 2 Jan 2027): free only when the repair goes ahead.
+ASSESSMENT_FEE = "R200"
+ASSESSMENT_TERMS = ("The assessment is free when we do the repair. If you decline or it can't be fixed, "
+                    f"{ASSESSMENT_FEE} covers the technician's time.")
+
+
+def no_free_diagnostic(text):
+    """Page descriptions may still promise a free diagnostic (older blog posts); don't repeat that in a post."""
+    text = re.sub(r"\bfree (diagnostics?|assessments?)\b(?! with repair)", "free assessment with repair", text)
+    return re.sub(r"\bFree (diagnostics?|assessments?)\b(?! with repair)", "Free assessment with repair", text)
+
+
 def write_location_fallback(url, device, facts):
     """Plain area post from the page's own description, used if no post was written for it."""
     dev = dict(APPLE_DEVICES)[device]
@@ -332,8 +344,8 @@ def write_location_fallback(url, device, facts):
         "subline": "Shop 4, Silvercrest Shopping Centre, Silvamonte",
         "price_from": "",
         "summary": f"Live or work in {area}? iAssist Repair handles {dev} repairs at our workshop in "
-                   f"Silvercrest Shopping Centre, Silvamonte.\n\n{facts['meta']}\n\n"
-                   "Every repair starts with a free diagnostic, so you know the cost before any work begins.",
+                   f"Silvercrest Shopping Centre, Silvamonte.\n\n{no_free_diagnostic(facts['meta'])}\n\n"
+                   f"Every repair starts with an assessment, so you know the cost before any work begins. {ASSESSMENT_TERMS}",
         "cta": "LEARN_MORE",
     }
 
@@ -345,7 +357,7 @@ def write_fallback(label, facts):
         "headline": title,
         "subline": label,
         "price_from": "",  # can't tell a "from" price apart from other numbers without Claude
-        "summary": f"{title} at iAssist Repair, Silvercrest Shopping Centre.\n\n{facts['meta']}\n\n"
+        "summary": f"{title} at iAssist Repair, Silvercrest Shopping Centre.\n\n{no_free_diagnostic(facts['meta'])}\n\n"
                    "Pop in or book online - we'll check your device and quote before any work starts.",
         "cta": "LEARN_MORE",
     }
@@ -360,7 +372,7 @@ def stale_prices(text, facts):
     """Rand amounts in a written post that no longer appear anywhere on the live page."""
     page = re.sub(r"[^\dR]", "", facts["text"] + facts["meta"])
     return [p for p in re.findall(r"R\s?\d[\d,]*\d|R\d", text)
-            if "R" + re.sub(r"\D", "", p) not in page]
+            if "R" + re.sub(r"\D", "", p) not in page and p != ASSESSMENT_FEE]
 
 
 def clean(post, facts):
@@ -627,28 +639,28 @@ STORM_GUST_KMH = 60
 STORM_GAP_DAYS = 7  # at most one storm post a week
 STORM_POSTS = [
     {"key": "playstation", "label": "Storm Damage", "page": f"{SITE}/blogs/repairs/ps5-no-signal-after-storm-hdmi-port",
-     "headline": "Console dead after the storm?", "subline": "Free diagnostic in Silvamonte, Johannesburg",
+     "headline": "Console dead after the storm?", "subline": "Free assessment when we do the repair",
      "summary": "Yesterday's {storm} reached our part of Johannesburg. If your PlayStation or Xbox won't turn on, shows no "
                 "picture, or the wired internet has stopped working, a surge may have reached the power supply, the HDMI "
-                "chip or the network port.\n\nDon't keep switching it on to test it. Unplug it and bring it in for a free "
-                "diagnostic. We repair power supplies and do board-level work in our Silvamonte workshop, and we quote "
-                "before any work starts.\n\nNext time a storm builds, unplug the power, HDMI and network cables, or put the "
+                "chip or the network port.\n\nDon't keep switching it on to test it. Unplug it and bring it in for an "
+                "assessment. We repair power supplies and do board-level work in our Silvamonte workshop, and we quote "
+                "before any work starts. " + ASSESSMENT_TERMS + "\n\nNext time a storm builds, unplug the power, HDMI and network cables, or put the "
                 "TV and console on one proper surge protector together.\n\nTap Learn more to see what lightning damages "
                 "inside a console."},
     {"key": "desktop", "label": "Storm Damage", "page": f"{SITE}/pages/imac-power-supply-repair",
-     "headline": "iMac or Mac mini dead after the storm?", "subline": "Free diagnostic in Silvamonte, Johannesburg",
+     "headline": "iMac or Mac mini dead after the storm?", "subline": "Free assessment when we do the repair",
      "summary": "Yesterday's {storm} reached our part of Johannesburg. A surge through the power or the network cable can "
                 "leave an iMac or Mac mini completely dead, often in the power supply or on the logic board.\n\nDon't keep "
-                "pressing the power button. Unplug it and bring it in for a free diagnostic. We do board-level repairs in "
-                "our Silvamonte workshop and quote before any work starts.\n\nNext time a storm builds, unplug the power "
+                "pressing the power button. Unplug it and bring it in for an assessment. We do board-level repairs in "
+                "our Silvamonte workshop and quote before any work starts. " + ASSESSMENT_TERMS + "\n\nNext time a storm builds, unplug the power "
                 "and network cables, or use a surge protector with voltage cut-off.\n\nTap Learn more for iMac power "
                 "supply repairs."},
     {"key": "iphone", "label": "Storm Damage", "page": f"{SITE}/blogs/repairs/lightning-damaged-phone-charger-iphone",
-     "headline": "Storm damage? We check it free", "subline": "iPhone, iPad, MacBook, iMac and consoles",
+     "headline": "Storm damage? Bring it in", "subline": "iPhone, iPad, MacBook, iMac and consoles",
      "summary": "Yesterday's {storm} reached our part of Johannesburg. If something stopped working afterwards, a charger "
                 "that won't charge, an iPhone that won't charge even on a new cable, a MacBook, iMac or console that won't "
                 "turn on, bring it in.\n\nTry another charger first: the charger often takes the hit. If that doesn't help, "
-                "we'll run a free diagnostic in our Silvamonte workshop and quote before any work starts.\n\nTap Learn "
+                "we'll assess it in our Silvamonte workshop and quote before any work starts. " + ASSESSMENT_TERMS + "\n\nTap Learn "
                 "more for what to check after a storm."},
 ]
 

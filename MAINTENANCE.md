@@ -46,7 +46,7 @@ The Button line is overridden by the robot's schedule; always write `Learn more`
 - South African English, plain and friendly, short paragraphs. 500–1100 characters.
 - Structure for device pages: 1–2 short paragraphs on the real problems/repairs **from that page**, then:
   - `Bring it to our workshop at Silvercrest Shopping Centre in Silvamonte, or we collect anywhere in Gauteng for a flat R300, insured both ways.` (only if the page itself says R300; otherwise say "ask us about door-to-door collection" with no price)
-  - `Every repair starts with a free diagnostic, so you know what's wrong and what it costs before any work begins. Repairs carry a 6-month warranty.`
+  - `Every repair starts with an assessment, so you know what's wrong and what it costs before any work begins. The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time. Repairs carry a 6-month warranty.`
   - `Tap Learn more for <Headline> prices and details.`
 - iPhone suburb posts: open with the page's own local story (a landmark, the kind of people who live/work there),
   connect it to how iPhones get used/damaged there, list repairs, then collection + diagnostic/warranty + `Tap Learn more for iPhone repair for <Area>.`
@@ -55,4 +55,7 @@ The Button line is overridden by the robot's schedule; always write `Learn more`
 - No phone numbers, email addresses, web addresses, hashtags or emojis. No "best", "cheapest", "#1".
 - Don't criticise other repair shops, even if the page does.
 - Only use the `Price:` field on pages about one specific repair with a clear "from" price; leave it empty on hub/model pages.
-- Every rand amount you write must appear on the live page (check.py enforces this).
+- Every rand amount you write must appear on the live page (check.py enforces this). The R200 assessment fee is the one exception: it applies shop-wide.
+- Assessment terms (Matthew, 2 Jan 2027): the assessment is free only when the customer goes ahead with the repair. If they decline the quote or it can't be
+  fixed, R200 covers the technician's time. Never write "free diagnostic", "free assessment" on its own, "no fix, no fee" or "no charge", even if the page
+  (or an older blog post) still says it. Use this wording: `The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time.`

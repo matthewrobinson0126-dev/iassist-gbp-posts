@@ -8,6 +8,8 @@ The console hums and the controller lights up, but the TV says "no signal". On a
 
 Sometimes the fix is simpler. Every Xbox One has an HDMI in port next to HDMI out, and the cable may be in the wrong one. We rule that out first.
 
-HDMI port replacement starts from R1,200 on every Xbox One model. If the HDMI chip is at fault, we quote that after the free diagnostic.
+HDMI port replacement starts from R1,200 on every Xbox One model. If the HDMI chip is at fault, we quote that after the diagnostic.
 
 Repairs carry a 6-month warranty. Tap Book to get the picture back.
+
+The assessment is free when we do the repair. If you decline or it can't be fixed, R200 covers the technician's time.
