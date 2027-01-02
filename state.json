@@ -1416,6 +1416,16 @@
       "headline": "MacBook Air Logic Board Repair",
       "button": "LEARN_MORE",
       "image": "2027-01-02-macbook-air-logic-board-repair-johannesburg.jpg"
+    },
+    {
+      "date": "2027-01-02",
+      "group": "areas",
+      "page": "https://iassist.net.za/pages/iphone-repair-silver-lakes",
+      "name": "iphone-repair-silver-lakes--iphone",
+      "writer": "bank",
+      "headline": "iPhone Repairs for Silver Lakes",
+      "button": "LEARN_MORE",
+      "image": "2027-01-02-iphone-repair-silver-lakes.jpg"
     }
   ],
   "credits": {
@@ -1494,6 +1504,7 @@
     "apple-repair-glenvista-bassonia--desktop",
     "iphone-repair-sandton--iphone",
     "apple-watch-speaker-repair-near-raumarais-park-atholl-gardens--watch",
-    "apple-repair-greenstone-hill--iphone"
+    "apple-repair-greenstone-hill--iphone",
+    "iphone-repair-silver-lakes--iphone"
   ]
 }
